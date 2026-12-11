@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deadlock Item Analyzer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Deadlock <span>Item Analyzer</span></h1>
+  <p class="sub">Escolha seu herói, marque quem está te matando e veja os melhores itens.</p>
+</header>
+
+<main>
+  <section>
+    <h2>1 · Seu herói</h2>
+    <div id="heroes" class="grid heroes"></div>
+  </section>
+
+  <section>
+    <h2>2 · Inimigos que te matam <small>(opcional)</small></h2>
+    <div id="enemies" class="grid heroes enemies"></div>
+    <div id="enemy-summary" class="threats"></div>
+  </section>
+
+  <section>
+    <h2>3 · Itens recomendados</h2>
+    <div id="filters" class="filters"></div>
+    <div id="results" class="results"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Protótipo · winrate real por herói da <a href="https://deadlock-api.com" target="_blank" rel="noopener">Deadlock API</a>
+  · counters heurísticos a partir das habilidades dos inimigos.</p>
+</footer>
+
+<script src="app.js?v=2"></script>
+</body>
+</html>
